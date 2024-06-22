@@ -7,6 +7,8 @@ This module provides a wrapper around various API endpoints, facilitating intera
 ## **Parameters**
 
 - `baseURL` (string): The base URL of the API.
+- `config` (object, optional): Configuration options for the API instance.
+  - `token` (string, optional): A bearer token for authentication. If set, this token will be used for all API calls.
 
 ## Methods
 
