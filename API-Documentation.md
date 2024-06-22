@@ -6,7 +6,7 @@ This module provides a wrapper around various API endpoints, facilitating intera
 ## Constructor
 `constructor(baseURL)`
 
-## **Parameters:**
+## **Parameters**
 
 - `baseURL` (string): The base URL of the API.
 
