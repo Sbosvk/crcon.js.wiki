@@ -1,8 +1,10 @@
 ## Overview
 This module provides a wrapper around various API endpoints, facilitating interaction with the backend. Each method corresponds to an API endpoint and uses the fetch API to perform HTTP requests.
 
+This version is fully compatible with the CRCON v10 API, ensuring all current features and endpoints are supported.
+
 ## Constructor
-`constructor(baseURL)`
+`constructor(baseURL, config = {})`
 
 ## **Parameters**
 
@@ -12,337 +14,302 @@ This module provides a wrapper around various API endpoints, facilitating intera
 
 ## Methods
 
-### asyncUploadVips()
+### async_upload_vips()
 
- Initiates an asynchronous upload of VIPs.
-
-**Returns:** Promise<any>
-
----
-
-
-### asyncUploadVipsResult()
-
- Retrieves the result of the asynchronous VIP upload.
+Initiates an asynchronous upload of VIPs.
 
 **Returns:** Promise<any>
 
 ---
 
+### async_upload_vips_result()
 
-### blacklistPlayer()
-
- Blacklists a player.
-
-**Returns:** Promise<any>
-
----
-
-
-### clearCache()
-
- Clears the cache.
+Retrieves the result of the asynchronous VIP upload.
 
 **Returns:** Promise<any>
 
 ---
 
+### blacklist_player()
 
-### dateScoreboard()
-
- Retrieves the date scoreboard.
-
-**Returns:** Promise<any>
-
----
-
-
-### describeAdminPingsDiscordWebhooksConfig()
-
- Describes the admin pings Discord webhooks configuration.
+Blacklists a player.
 
 **Returns:** Promise<any>
 
 ---
 
+### clear_cache()
 
-### describeAuditDiscordWebhooksConfig()
-
- Describes the audit Discord webhooks configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### describeAutoBroadcastsConfig()
-
- Describes the auto broadcasts configuration.
+Clears the cache.
 
 **Returns:** Promise<any>
 
 ---
 
+### get_date_scoreboard()
 
-### describeAutoModLevelConfig()
-
- Describes the auto mod level configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### describeAutoModNoLeaderConfig()
-
- Describes the auto mod no leader configuration.
+Retrieves the date scoreboard.
 
 **Returns:** Promise<any>
 
 ---
 
+### get_admin_pings_discord_webhooks_config()
 
-### describeAutoModSeedingConfig()
-
- Describes the auto mod seeding configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### describeAutoModSoloTankConfig()
-
- Describes the auto mod solo tank configuration.
+Retrieves the admin pings Discord webhooks configuration.
 
 **Returns:** Promise<any>
 
 ---
 
+### get_audit_discord_webhooks_config()
 
-### describeCameraDiscordWebhooksConfig()
-
- Describes the camera Discord webhooks configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### describeCameraNotificationConfig()
-
- Describes the camera notification configuration.
+Retrieves the audit Discord webhooks configuration.
 
 **Returns:** Promise<any>
 
 ---
 
+### get_auto_broadcasts_config()
 
-### describeChatCommandsConfig()
-
- Describes the chat commands configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### describeChatDiscordWebhooksConfig()
-
- Describes the chat Discord webhooks configuration.
+Retrieves the auto broadcasts configuration.
 
 **Returns:** Promise<any>
 
 ---
 
+### get_auto_mod_level_config()
 
-### describeExpiredVipConfig()
-
- Describes the expired VIP configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### describeKillsDiscordWebhooksConfig()
-
- Describes the kills Discord webhooks configuration.
+Retrieves the auto mod level configuration.
 
 **Returns:** Promise<any>
 
 ---
 
+### get_auto_mod_no_leader_config()
 
-### describeLogLineWebhookConfig()
-
- Describes the log line webhook configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### describeLogStreamConfig()
-
- Describes the log stream configuration.
+Retrieves the auto mod no leader configuration.
 
 **Returns:** Promise<any>
 
 ---
 
+### get_auto_mod_seeding_config()
 
-### describeNameKickConfig()
-
- Describes the name kick configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### describeRconConnectionSettingsConfig()
-
- Describes the RCON connection settings configuration.
+Retrieves the auto mod seeding configuration.
 
 **Returns:** Promise<any>
 
 ---
 
+### get_auto_mod_solo_tank_config()
 
-### describeRconServerSettingsConfig()
-
- Describes the RCON server settings configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### describeRealVipConfig()
-
- Describes the real VIP configuration.
+Retrieves the auto mod solo tank configuration.
 
 **Returns:** Promise<any>
 
 ---
 
+### get_camera_discord_webhooks_config()
 
-### describeScorebotConfig()
-
- Describes the scorebot configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### describeServerNameChangeConfig()
-
- Describes the server name change configuration.
+Retrieves the camera Discord webhooks configuration.
 
 **Returns:** Promise<any>
 
 ---
 
+### get_camera_notification_config()
 
-### describeStandardBroadcastMessages()
-
- Describes the standard broadcast messages.
-
-**Returns:** Promise<any>
-
----
-
-
-### describeStandardPunishmentsMessages()
-
- Describes the standard punishments messages.
+Retrieves the camera notification configuration.
 
 **Returns:** Promise<any>
 
 ---
 
+### get_chat_commands_config()
 
-### describeStandardWelcomeMessages()
-
- Describes the standard welcome messages.
-
-**Returns:** Promise<any>
-
----
-
-
-### describeSteamConfig()
-
- Describes the Steam configuration.
+Retrieves the chat commands configuration.
 
 **Returns:** Promise<any>
 
 ---
 
+### get_chat_discord_webhooks_config()
 
-### describeTkBanOnConnectConfig()
-
- Describes the TK ban on connect configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### describeVacGameBansConfig()
-
- Describes the VAC game bans configuration.
+Retrieves the chat Discord webhooks configuration.
 
 **Returns:** Promise<any>
 
 ---
 
+### get_expired_vip_config()
 
-### describeVotekickAutotoggleConfig()
-
- Describes the votekick autotoggle configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### describeVotemapConfig()
-
- Describes the votemap configuration.
+Retrieves the expired VIP configuration.
 
 **Returns:** Promise<any>
 
 ---
 
+### get_kills_discord_webhooks_config()
 
-### describeWatchlistDiscordWebhooksConfig()
-
- Describes the watchlist Discord webhooks configuration.
+Retrieves the kills Discord webhooks configuration.
 
 **Returns:** Promise<any>
 
 ---
 
+### get_log_line_webhook_config()
 
-### doAddAdmin(steam_id_64, role, name)
+Retrieves the log line webhook configuration.
 
- Adds an admin.
+**Returns:** Promise<any>
+
+---
+
+### get_log_stream_config()
+
+Retrieves the log stream configuration.
+
+**Returns:** Promise<any>
+
+---
+
+### get_name_kick_config()
+
+Retrieves the name kick configuration.
+
+**Returns:** Promise<any>
+
+---
+
+### get_rcon_connection_settings_config()
+
+Retrieves the RCON connection settings configuration.
+
+**Returns:** Promise<any>
+
+---
+
+### get_rcon_server_settings_config()
+
+Retrieves the RCON server settings configuration.
+
+**Returns:** Promise<any>
+
+---
+
+### get_real_vip_config()
+
+Retrieves the real VIP configuration.
+
+**Returns:** Promise<any>
+
+---
+
+### get_scorebot_config()
+
+Retrieves the scorebot configuration.
+
+**Returns:** Promise<any>
+
+---
+
+### get_server_name_change_config()
+
+Retrieves the server name change configuration.
+
+**Returns:** Promise<any>
+
+---
+
+### get_standard_broadcast_messages()
+
+Retrieves the standard broadcast messages.
+
+**Returns:** Promise<any>
+
+---
+
+### get_standard_punishments_messages()
+
+Retrieves the standard punishments messages.
+
+**Returns:** Promise<any>
+
+---
+
+### get_standard_welcome_messages()
+
+Retrieves the standard welcome messages.
+
+**Returns:** Promise<any>
+
+---
+
+### get_steam_config()
+
+Retrieves the Steam configuration.
+
+**Returns:** Promise<any>
+
+---
+
+### get_tk_ban_on_connect_config()
+
+Retrieves the TK ban on connect configuration.
+
+**Returns:** Promise<any>
+
+---
+
+### get_vac_game_bans_config()
+
+Retrieves the VAC game bans configuration.
+
+**Returns:** Promise<any>
+
+---
+
+### get_votekick_autotoggle_config()
+
+Retrieves the votekick autotoggle configuration.
+
+**Returns:** Promise<any>
+
+---
+
+### get_votemap_config()
+
+Retrieves the votemap configuration.
+
+**Returns:** Promise<any>
+
+---
+
+### get_watchlist_discord_webhooks_config()
+
+Retrieves the watchlist Discord webhooks configuration.
+
+**Returns:** Promise<any>
+
+---
+
+### add_admin(steam_id_64, role, name)
+
+Adds an admin.
 
 **Parameters:**
 - `steam_id_64` (*string*): The Steam ID.
 - `role` (*string*): The role of the admin.
 - `name` (*string*): The name of the admin.
+
 **Returns:** Promise<any>
 
 ---
 
+### add_map_to_rotation(map_name, after_map_name = null, after_map_name_number = null)
 
-### doAddMapToRotation(map_name, after_map_name = null, after_map_name_number = null)
-
- Adds a map to the rotation.
+Adds a map to the rotation.
 
 **Parameters:**
 
@@ -354,20 +321,17 @@ This module provides a wrapper around various API endpoints, facilitating intera
 
 ---
 
+### add_map_to_whitelist(map_name)
 
-### doAddMapToWhitelist()
-
- Adds a map to the whitelist.
+Adds a map to the whitelist.
 
 **Returns:** Promise<any>
 
 ---
 
+### add_maps_to_rotation(maps)
 
-
-### doAddMapsToRotation(maps)
-
- Adds multiple maps to the rotation.
+Adds multiple maps to the rotation.
 
 **Parameters:**
 
@@ -377,21 +341,17 @@ This module provides a wrapper around various API endpoints, facilitating intera
 
 ---
 
+### add_maps_to_whitelist(maps)
 
-### doAddMapsToWhitelist()
-
-
- Adds multiple maps to the whitelist.
-
+Adds multiple maps to the whitelist.
 
 **Returns:** Promise<any>
 
 ---
 
+### add_vip(name, steam_id_64, expiration)
 
-### doAddVip(name, steam_id_64, expiration)
-
- Adds a VIP.
+Adds a VIP.
 
 **Parameters:**
 
@@ -403,10 +363,9 @@ This module provides a wrapper around various API endpoints, facilitating intera
 
 ---
 
+### ban_profanities(profanities)
 
-### doBanProfanities(profanities)
-
- Bans a list of profanities.
+Bans a list of profanities.
 
 **Parameters:**
 
@@ -416,10 +375,9 @@ This module provides a wrapper around various API endpoints, facilitating intera
 
 ---
 
+### kick_player(player, reason, by, steam_id_64 = null)
 
-### doKick(player, reason, by, steam_id_64 = null)
-
- Kicks a player.
+Kicks a player.
 
 **Parameters:**
 
@@ -432,27 +390,25 @@ This module provides a wrapper around various API endpoints, facilitating intera
 
 ---
 
+### message_player(player = null, steam_id_64 = null, message, by, save_message = false)
 
-### doMessagePlayer(player = null, steam_id_64 = null, message, by, save_message = false)
-
- Sends a message to a player.
+Sends a message to a player.
 
 **Parameters:**
 
 - `player` (*string*, optional): The player to message.
 - `steam_id_64` (*string*, optional): The Steam ID of the player.
 - `message` (*string*): The message to send.
-- `by` (string): The admin sending the message.
+- `by` (*string*): The admin sending the message.
 - `save_message` (*boolean*, optional): Whether to save the message.
 
 **Returns:** Promise<any>
 
 ---
 
+### perma_ban_player(player = null, steam_id_64 = null, reason, by)
 
-### doPermaBan(player = null, steam_id_64 = null, reason, by)
-
- Permanently bans a player.
+Permanently bans a player.
 
 **Parameters:**
 
@@ -465,10 +421,9 @@ This module provides a wrapper around various API endpoints, facilitating intera
 
 ---
 
+### punish_player(player, reason, by)
 
-### doPunish(player, reason, by)
-
- Punishes a player.
+Punishes a player.
 
 **Parameters:**
 
@@ -480,19 +435,17 @@ This module provides a wrapper around various API endpoints, facilitating intera
 
 ---
 
+### reconnect_gameserver()
 
-### doReconnectGameserver()
-
- Reconnects the game server.
+Reconnects the game server.
 
 **Returns:** Promise<any>
 
 ---
 
+### remove_admin(steam_id_64)
 
-### doRemoveAdmin(steam_id_64)
-
- Removes an admin.
+Removes an admin.
 
 **Parameters:**
 
@@ -502,19 +455,17 @@ This module provides a wrapper around various API endpoints, facilitating intera
 
 ---
 
+### remove_all_vips()
 
-### doRemoveAllVips()
-
- Removes all VIPs.
+Removes all VIPs.
 
 **Returns:** Promise<any>
 
 ---
 
+### remove_map_from_rotation(map_name, map_number = null)
 
-### doRemoveMapFromRotation(map_name, map_number = null)
-
- Removes a map from the rotation.
+Removes a map from the rotation.
 
 **Parameters:**
 
@@ -525,19 +476,17 @@ This module provides a wrapper around various API endpoints, facilitating intera
 
 ---
 
+### remove_map_from_whitelist(map_name)
 
-### doRemoveMapFromWhitelist()
-
- Removes a map from the whitelist.
+Removes a map from the whitelist.
 
 **Returns:** Promise<any>
 
 ---
 
+### remove_maps_from_rotation(maps)
 
-### doRemoveMapsFromRotation(maps)
-
- Removes multiple maps from the rotation.
+Removes multiple maps from the rotation.
 
 **Parameters:**
 
@@ -547,19 +496,17 @@ This module provides a wrapper around various API endpoints, facilitating intera
 
 ---
 
+### remove_maps_from_whitelist(maps)
 
-### doRemoveMapsFromWhitelist()
-
- Removes multiple maps from the whitelist.
+Removes multiple maps from the whitelist.
 
 **Returns:** Promise<any>
 
 ---
 
+### remove_perma_ban(ban_log)
 
-### doRemovePermaBan(ban_log)
-
- Removes a permanent ban.
+Removes a permanent ban.
 
 **Parameters:**
 
@@ -569,10 +516,9 @@ This module provides a wrapper around various API endpoints, facilitating intera
 
 ---
 
+### remove_temp_ban(ban_log = null, steam_id_64 = null)
 
-### doRemoveTempBan(ban_log = null, steam_id_64 = null)
-
- Removes a temporary ban.
+Removes a temporary ban.
 
 **Parameters:**
 
@@ -583,10 +529,9 @@ This module provides a wrapper around various API endpoints, facilitating intera
 
 ---
 
+### remove_vip(steam_id_64)
 
-### doRemoveVip(steam_id_64)
-
- Removes a VIP.
+Removes a VIP.
 
 **Parameters:**
 
@@ -596,28 +541,25 @@ This module provides a wrapper around various API endpoints, facilitating intera
 
 ---
 
+### reset_map_whitelist()
 
-### doResetMapWhitelist()
-
- Resets the map whitelist.
-
-**Returns:** Promise<any>
-
----
-
-
-### doResetVotekickThreshold()
-
- Resets the votekick threshold.
+Resets the map whitelist.
 
 **Returns:** Promise<any>
 
 ---
 
+### reset_votekick_threshold()
 
-### doSaveSetting(name, value)
+Resets the votekick threshold.
 
- Saves a setting.
+**Returns:** Promise<any>
+
+---
+
+### save_setting(name, value)
+
+Saves a setting.
 
 **Parameters:**
 
@@ -628,56 +570,51 @@ This module provides a wrapper around various API endpoints, facilitating intera
 
 ---
 
+### perform_service_action()
 
-### doService()
-
- Performs a service action.
-
-**Returns:** Promise<any>
-
----
-
-
-### doSetMapWhitelist()
-
- Sets the map whitelist.
+Performs a service action.
 
 **Returns:** Promise<any>
 
 ---
 
+### set_map_whitelist(maps)
 
-### doSwitchPlayerNow(player, by)
+Sets the map whitelist.
 
- Switches a player immediately.
+**Returns:** Promise<any>
+
+---
+
+### switch_player_now(player, by)
+
+Switches a player immediately.
 
 **Parameters:**
 
 - `player` (*string*): The player to switch.
 - `by` (*string*): The admin initiating the switch.
 
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### switch_player_on_death(player, by)
 
-### doSwitchPlayerOnDeath(player, by)
-
- Switches a player on death.
+Switches a player on death.
 
 **Parameters:**
 
 - `player` (*string*): The player to switch.
 - `by` (*string*): The admin initiating the switch.
 
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### temp_ban_player(player = null, steam_id_64 = null, duration_hours = 2, reason = '', by = '')
 
-### doTempBan(player = null, steam_id_64 = null, duration_hours = 2, reason = '', by = '')
-
- Temporarily bans a player.
+Temporarily bans a player.
 
 **Parameters:**
 
@@ -687,800 +624,491 @@ This module provides a wrapper around various API endpoints, facilitating intera
 - `reason` (*string*, optional): The reason for the ban.
 - `by` (*string*, optional): The admin initiating the ban.
 
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### unban_player(steam_id_64)
 
-### doUnban(steam_id_64)
-
- Unbans a player.
+Unbans a player.
 
 **Parameters:**
 
 - `steam_id_64` (*string*): The Steam ID of the player to unban.
 
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### unban_profanities(profanities)
 
-### doUnbanProfanities(profanities)
-
- Unbans a list of profanities.
+Unbans a list of profanities.
 
 **Parameters:**
 
 - `profanities` (*array*): An array of profanities to unban.
 
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### unwatch_player(player)
 
-### doUnwatchPlayer()
-
- Unwatches a player.
-
-**Returns:** Promise<any>
-
----
-
-
-### doWatchPlayer()
-
- Watches a player.
-
-**Returns:** Promise<any>
-
----
-
-
-### downloadVips()
-
- Downloads the VIP list.
-
-**Returns:** Promise<any>
-
----
-
-
-### flagPlayer()
-
- Flags a player.
-
-**Returns:** Promise<any>
-
----
-
-
-### getAdminGroups()
-
- Retrieves the admin groups.
-
-**Returns:** Promise<any>
-
----
-
-
-### getAdminIds()
-
- Retrieves the admin IDs.
-
-**Returns:** Promise<any>
-
----
-
-
-### getAdminPingsDiscordWebhooksConfig()
-
- Retrieves the admin pings Discord webhooks configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### getAllDiscordWebhooksConfig()
-
- Retrieves all Discord webhooks configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### getAllStandardMessageConfig()
-
- Retrieves all standard message configurations.
-
-**Returns:** Promise<any>
-
----
-
-
-### getAuditDiscordWebhooksConfig()
-
- Retrieves the audit Discord webhooks configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### getAuditLogs()
-
- Retrieves the audit logs.
-
-**Returns:** Promise<any>
-
----
-
-
-### getAuditLogsAutocomplete()
-
- Retrieves autocomplete data for audit logs.
-
-**Returns:** Promise<any>
-
----
-
-
-### getAutoBroadcastsConfig()
-
- Retrieves the auto broadcasts configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### getAutoModLevelConfig()
-
- Retrieves the auto mod level configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### getAutoModNoLeaderConfig()
-
- Retrieves the auto mod no leader configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### getAutoModSeedingConfig()
-
- Retrieves the auto mod seeding configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### getAutoModSoloTankConfig()
-
- Retrieves the auto mod solo tank configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### getAutoSettings()
-
- Retrieves auto settings.
-
-**Returns:** Promise<any>
-
----
-
-
-### getAutobalanceEnabled()
-
- Retrieves the autobalance enabled status.
-
-**Returns:** Promise<any>
-
----
-
-
-### getAutobalanceThreshold()
-
- Retrieves the autobalance threshold.
-
-**Returns:** Promise<any>
-
----
-
-
-### getBan(steam_id_64)
-
- Retrieves bans for a specific Steam ID.
+Unwatches a player.
 
 **Parameters:**
 
-- `steam_id_64` (*string*): The Steam ID to check.
+- `player` (*string*): The player to unwatch.
 
-**Returns:** Promise<any>
-
----
-
-
-### getBans()
-
- Retrieves all bans.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### watch_player(player)
 
-### getBroadcastMessage()
+Watches a player.
 
- Retrieves the broadcast message.
+**Parameters:**
 
-**Returns:** Promise<any>
+- `player` (*string*): The player to watch.
 
----
-
-
-### getCameraDiscordWebhooksConfig()
-
- Retrieves the camera Discord webhooks configuration.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### download_vips()
 
-### getCameraNotificationConfig()
+Downloads the VIP list.
 
- Retrieves the camera notification configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### getChatCommandsConfig()
-
- Retrieves the chat commands configuration.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### flag_player(player)
 
-### getChatDiscordWebhooksConfig()
+Flags a player.
 
- Retrieves the chat Discord webhooks configuration.
+**Parameters:**
 
-**Returns:** Promise<any>
+- `player` (*string*): The player to flag.
 
----
-
-
-### getConnectionInfo()
-
- Retrieves connection information.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_admin_groups()
 
-### getCurrentMapSequence()
+Retrieves the admin groups.
 
- Retrieves the current map sequence.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_admin_ids()
 
-### getDetailedPlayerInfo(player)
+Retrieves the admin IDs.
 
- Retrieves detailed information for a specific player.
+**Returns:** Promise<any)
+
+---
+
+### get_all_discord_webhooks_config()
+
+Retrieves all Discord webhooks configuration.
+
+**Returns:** Promise<any)
+
+---
+
+### get_all_standard_message_config()
+
+Retrieves all standard message configurations.
+
+**Returns:** Promise<any)
+
+---
+
+### get_audit_logs()
+
+Retrieves the audit logs.
+
+**Returns:** Promise<any)
+
+---
+
+### get_auto_settings()
+
+Retrieves auto settings.
+
+**Returns:** Promise<any)
+
+---
+
+### get_autobalance_enabled()
+
+Retrieves the autobalance enabled status.
+
+**Returns:** Promise<any)
+
+---
+
+### get_autobalance_threshold()
+
+Retrieves the autobalance threshold.
+
+**Returns:** Promise<any)
+
+---
+
+### get_bans()
+
+Retrieves all bans.
+
+**Returns:** Promise<any)
+
+---
+
+### get_broadcast_message()
+
+Retrieves the broadcast message.
+
+**Returns:** Promise<any)
+
+---
+
+### get_connection_info()
+
+Retrieves connection information.
+
+**Returns:** Promise<any)
+
+---
+
+### get_current_map_sequence()
+
+Retrieves the current map sequence.
+
+**Returns:** Promise<any)
+
+---
+
+### get_detailed_player_info(player)
+
+Retrieves detailed information for a specific player.
 
 **Parameters:**
 
 - `player` (*string*): The player to get details for.
 
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_detailed_players()
 
-### getDetailedPlayers()
+Retrieves detailed information for all players.
 
- Retrieves detailed information for all players.
-
-**Returns:** Promise<any>
-
----
-
-
-### getExpiredVipConfig()
-
- Retrieves the expired VIP configuration.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_gamestate()
 
-### getGamestate()
+Retrieves the current game state.
 
- Retrieves the current game state.
-
-**Returns:** Promise<any>
-
----
-
-
-### getHistoricalLogs()
-
- Retrieves historical logs.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_historical_logs()
 
-### getIdleAutokickTime()
+Retrieves historical logs.
 
- Retrieves the idle autokick time.
-
-**Returns:** Promise<any>
-
----
-
-
-### getIngameMods()
-
- Retrieves information about in-game moderators.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_idle_autokick_time()
 
-### getKillsDiscordWebhooksConfig()
+Retrieves the idle autokick time.
 
- Retrieves the kills Discord webhooks configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### getLiveGameStats()
-
- Retrieves live game statistics.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_ingame_mods()
 
-### getLogLineWebhookConfig()
+Retrieves information about in-game moderators.
 
- Retrieves the log line webhook configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### getLogStreamConfig()
-
- Retrieves the log stream configuration.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_live_game_stats()
 
-### getLogs(args, kwargs)
+Retrieves live game statistics.
 
- Retrieves logs.
+**Returns:** Promise<any)
+
+---
+
+### get_logs(args, kwargs)
+
+Retrieves logs.
 
 **Parameters:**
 
 - `args` (*any*): Arguments for the log retrieval.
 - `kwargs` (*any*): Keyword arguments for the log retrieval.
 
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_map()
 
-### getMap()
+Retrieves the current map.
 
- Retrieves the current map.
-
-**Returns:** Promise<any>
-
----
-
-
-### getMapHistory()
-
- Retrieves the map history.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_map_history()
 
-### getMapRotation()
+Retrieves the map history.
 
- Retrieves the map rotation.
-
-**Returns:** Promise<any>
-
----
-
-
-### getMapScoreboard()
-
- Retrieves the map scoreboard.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_map_rotation()
 
-### getMapShuffleEnabled()
+Retrieves the map rotation.
 
- Retrieves the map shuffle enabled status.
-
-**Returns:** Promise<any>
-
----
-
-
-### getMapWhitelist()
-
- Retrieves the map whitelist.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_map_scoreboard()
 
-### getMaps()
+Retrieves the map scoreboard.
 
- Retrieves the list of maps.
-
-**Returns:** Promise<any>
-
----
-
-
-### getMaxPingAutokick()
-
- Retrieves the max ping autokick value.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_map_shuffle_enabled()
 
-### getName()
+Retrieves the map shuffle enabled status.
 
- Retrieves the server name.
-
-**Returns:** Promise<any>
-
----
-
-
-### getNameKickConfig()
-
- Retrieves the name kick configuration.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_map_whitelist()
 
-### getNextMap()
+Retrieves the map whitelist.
 
- Retrieves the next map in the rotation.
-
-**Returns:** Promise<any>
-
----
-
-
-### getOnlineConsoleAdmins()
-
- Retrieves the list of online console admins.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_maps()
 
-### getOnlineMods()
+Retrieves the list of maps.
 
- Retrieves the list of online moderators.
-
-**Returns:** Promise<any>
-
----
-
-
-### getOwnUserPermissions()
-
- Retrieves the permissions of the current user.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_max_ping_autokick()
 
-### getPermaBans()
+Retrieves the max ping autokick value.
 
- Retrieves the list of permanent bans.
-
-**Returns:** Promise<any>
-
----
-
-
-### getPlayerComment()
-
- Retrieves comments about players.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_online_console_admins()
 
-### getPlayerInfo(player, can_fail = false)
+Retrieves the list of online console admins.
 
- Retrieves information about a specific player.
+**Returns:** Promise<any)
+
+---
+
+### get_online_mods()
+
+Retrieves the list of online moderators.
+
+**Returns:** Promise<any)
+
+---
+
+### get_own_user_permissions()
+
+Retrieves the permissions of the current user.
+
+**Returns:** Promise<any)
+
+---
+
+### get_perma_bans()
+
+Retrieves the list of permanent bans.
+
+**Returns:** Promise<any)
+
+---
+
+### get_player_comment()
+
+Retrieves comments about players.
+
+**Returns:** Promise<any)
+
+---
+
+### get_player_info(player, can_fail = false)
+
+Retrieves information about a specific player.
 
 **Parameters:**
 
 - `player` (*string*): The player to get information about.
 - `can_fail` (*boolean*, optional): Whether the request can fail.
 
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_player_messages()
 
-### getPlayerMessages()
+Retrieves messages sent to players.
 
- Retrieves messages sent to players.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_player_ids(as_dict = false)
 
-### getPlayerIds(as_dict = false)
-
- Retrieves player IDs.
+Retrieves player IDs.
 
 **Parameters:**
 
 - `as_dict` (*boolean*, optional): Whether to return the result as a dictionary.
 
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_players()
 
-### getPlayers()
+Retrieves the list of players.
 
- Retrieves the list of players.
-
-**Returns:** Promise<any>
-
----
-
-
-### getPlayersFast()
-
- Retrieves the list of players quickly.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_previous_map()
 
-### getPreviousMap()
+Retrieves the previous map.
 
- Retrieves the previous map.
-
-**Returns:** Promise<any>
-
----
-
-
-### getProfanities()
-
- Retrieves the list of profanities.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_profanities()
 
-### getQueueLength()
+Retrieves the list of profanities.
 
- Retrieves the queue length.
-
-**Returns:** Promise<any>
-
----
-
-
-### getRconConnectionSettingsConfig()
-
- Retrieves the RCON connection settings configuration.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_queue_length()
 
-### getRconServerSettingsConfig()
+Retrieves the queue length.
 
- Retrieves the RCON server settings configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### getRealVipConfig()
-
- Retrieves the real VIP configuration.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_recent_logs()
 
-### getRecentLogs()
+Retrieves recent logs.
 
- Retrieves recent logs.
-
-**Returns:** Promise<any>
-
----
-
-
-### getRoundTimeRemaining()
-
- Retrieves the remaining round time.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_round_time_remaining()
 
-### getScoreboardMaps()
+Retrieves the remaining round time.
 
- Retrieves the scoreboard maps.
-
-**Returns:** Promise<any>
-
----
-
-
-### getScorebotConfig()
-
- Retrieves the scorebot configuration.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_scoreboard_maps()
 
-### getServerNameChangeConfig()
+Retrieves the scoreboard maps.
 
- Retrieves the server name change configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### getServerSettings()
-
- Retrieves the server settings.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_server_name()
 
-### getServerStats()
+Retrieves the server name.
 
- Retrieves the server statistics.
-
-**Returns:** Promise<any>
-
----
-
-
-### getServices()
-
- Retrieves the services.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_server_settings()
 
-### getSlots()
+Retrieves the server settings.
 
- Retrieves the server slots information.
-
-**Returns:** Promise<any>
-
----
-
-
-### getStandardBroadcastMessages()
-
- Retrieves the standard broadcast messages.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_server_stats()
 
-### getStandardPunishmentsMessages()
+Retrieves the server statistics.
 
- Retrieves the standard punishments messages.
-
-**Returns:** Promise<any>
-
----
-
-
-### getStandardWelcomeMessages()
-
- Retrieves the standard welcome messages.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_services()
 
-### getStatus()
+Retrieves the services.
 
- Retrieves the server status.
-
-**Returns:** Promise<any>
-
----
-
-
-### getSteamConfig()
-
- Retrieves the Steam configuration.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_slots()
 
-### getStructuredLogs(since_min_ago, filter_action = null, filter_player = null)
+Retrieves the server slots information.
 
- Retrieves structured logs.
+**Returns:** Promise<any)
+
+---
+
+### get_status()
+
+Retrieves the server status.
+
+**Returns:** Promise<any)
+
+---
+
+### get_structured_logs(since_min_ago, filter_action = null, filter_player = null)
+
+Retrieves structured logs.
 
 **Parameters:**
 
@@ -1488,1046 +1116,961 @@ This module provides a wrapper around various API endpoints, facilitating intera
 - `filter_action` (*string*, optional): Filter by action.
 - `filter_player` (*string*, optional): Filter by player.
 
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_team_objective_scores()
 
-### getTeamObjectiveScores()
+Retrieves the team objective scores.
 
- Retrieves the team objective scores.
-
-**Returns:** Promise<any>
-
----
-
-
-### getTeamSwitchCooldown()
-
- Retrieves the team switch cooldown.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_team_switch_cooldown()
 
-### getTeamView()
+Retrieves the team switch cooldown.
 
- Retrieves the team view.
-
-**Returns:** Promise<any>
-
----
-
-
-### getTempBans()
-
- Retrieves the list of temporary bans.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_team_view()
 
-### getTkBanOnConnectConfig()
+Retrieves the team view.
 
- Retrieves the TK ban on connect configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### getVacGameBansConfig()
-
- Retrieves the VAC game bans configuration.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_temp_bans()
 
-### getVersion()
+Retrieves the list of temporary bans.
 
- Retrieves the server version.
-
-**Returns:** Promise<any>
-
----
-
-
-### getVipIds()
-
- Retrieves the VIP IDs.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_version()
 
-### getVipSlotsNum()
+Retrieves the server version.
 
- Retrieves the number of VIP slots.
-
-**Returns:** Promise<any>
-
----
-
-
-### getVipsCount()
-
- Retrieves the count of VIPs.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_vip_ids()
 
-### getVotekickAutotoggleConfig()
+Retrieves the VIP IDs.
 
- Retrieves the votekick autotoggle configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### getVotekickEnabled()
-
- Retrieves the votekick enabled status.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_vip_slots_num()
 
-### getVotekickThreshold()
+Retrieves the number of VIP slots.
 
- Retrieves the votekick threshold.
-
-**Returns:** Promise<any>
-
----
-
-
-### getVotemapConfig()
-
- Retrieves the votemap configuration.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_vips_count()
 
-### getVotemapStatus()
+Retrieves the count of VIPs.
 
- Retrieves the votemap status.
-
-**Returns:** Promise<any>
-
----
-
-
-### getWatchlistDiscordWebhooksConfig()
-
- Retrieves the watchlist Discord webhooks configuration.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_votekick_autotoggle_config()
 
-### getWelcomeMessage()
+Retrieves the votekick autotoggle configuration.
 
- Retrieves the welcome message.
-
-**Returns:** Promise<any>
-
----
-
-
-### isLoggedIn()
-
- Checks if the user is logged in.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_votekick_enabled()
 
-### liveScoreboard()
+Retrieves the votekick enabled status.
 
- Retrieves the live scoreboard.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### get_votekick_threshold()
+
+Retrieves the votekick threshold.
+
+**Returns:** Promise<any)
+
+---
+
+### get_votemap_status()
+
+Retrieves the votemap status.
+
+**Returns:** Promise<any)
+
+---
+
+### get_welcome_message()
+
+Retrieves the welcome message.
+
+**Returns:** Promise<any)
+
+---
+
+### is_logged_in()
+
+Checks if the user is logged in.
+
+**Returns:** Promise<any)
+
+---
+
+### live_scoreboard()
+
+Retrieves the live scoreboard.
+
+**Returns:** Promise<any)
+
+---
 
 ### login()
 
- Logs in the user.
+Logs in the user.
 
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
-
 
 ### logout()
 
- Logs out the user.
+Logs out the user.
 
-**Returns:** Promise<any>
-
----
-
-
-### player()
-
- Retrieves player information.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### run_raw_command(command)
 
-### playersHistory()
-
- Retrieves player history.
-
-**Returns:** Promise<any>
-
----
-
-
-### postPlayerComment()
-
- Posts a comment about a player.
-
-**Returns:** Promise<any>
-
----
-
-
-### publicInfo()
-
- Retrieves public information.
-
-**Returns:** Promise<any>
-
----
-
-
-### resetVotemapState()
-
- Resets the votemap state.
-
-**Returns:** Promise<any>
-
----
-
-
-### runRawCommand()
-
- Runs a raw command.
-
-**Returns:** Promise<any>
-
----
-
-
-### serverList()
-
- Retrieves the server list.
-
-**Returns:** Promise<any>
-
----
-
-
-### setAdminPingsDiscordWebhooksConfig()
-
- Sets the admin pings Discord webhooks configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### setAuditDiscordWebhooksConfig()
-
- Sets the audit Discord webhooks configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### setAutoBroadcastsConfig()
-
- Sets the auto broadcasts configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### setAutoModLevelConfig()
-
- Sets the auto mod level configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### setAutoModNoLeaderConfig()
-
- Sets the auto mod no leader configuration.
-
-**Returns:** Promise<any>
-
----
-
-### setAutoModSeedingConfig()
-
- Sets the auto mod seeding configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### setAutoModSoloTankConfig()
-
- Sets the auto mod solo tank configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### setAutoSettings()
-
- Sets auto settings.
-
-**Returns:** Promise<any>
-
----
-
-
-### setAutobalanceEnabled(bool_)
-
- Sets the autobalance enabled status.
+Runs a raw command.
 
 **Parameters:**
 
-- `bool_` (*boolean*): The status to set.
+- `command` (*string*): The raw command to execute.
 
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### server_list()
 
-### setAutobalanceThreshold(max_diff)
+Retrieves the server list.
 
- Sets the autobalance threshold.
+**Returns:** Promise<any)
+
+---
+
+### set_admin_pings_discord_webhooks_config(config)
+
+Sets the admin pings Discord webhooks configuration.
+
+**Parameters:**
+
+- `config` (*object*): The configuration object.
+
+**Returns:** Promise<any)
+
+---
+
+### set_audit_discord_webhooks_config(config)
+
+Sets the audit Discord webhooks configuration.
+
+**Parameters:**
+
+- `config` (*object*): The configuration object.
+
+**Returns:** Promise<any)
+
+---
+
+### set_auto_broadcasts_config(config)
+
+Sets the auto broadcasts configuration.
+
+**Parameters:**
+
+- `config` (*object*): The configuration object.
+
+**Returns:** Promise<any)
+
+---
+
+### set_auto_mod_level_config(config)
+
+Sets the auto mod level configuration.
+
+**Parameters:**
+
+- `config` (*object*): The configuration object.
+
+**Returns:** Promise<any)
+
+---
+
+### set_auto_mod_no_leader_config(config)
+
+Sets the auto mod no leader configuration.
+
+**Parameters:**
+
+- `config` (*object*): The configuration object.
+
+**Returns:** Promise<any)
+
+---
+
+### set_auto_mod_seeding_config(config)
+
+Sets the auto mod seeding configuration.
+
+**Parameters:**
+
+- `config` (*object*): The configuration object.
+
+**Returns:** Promise<any)
+
+---
+
+### set_auto_mod_solo_tank_config(config)
+
+Sets the auto mod solo tank configuration.
+
+**Parameters:**
+
+- `config` (*object*): The configuration object.
+
+**Returns:** Promise<any)
+
+---
+
+### set_autobalance_enabled(enabled)
+
+Sets the autobalance enabled status.
+
+**Parameters:**
+
+- `enabled` (*boolean*): The status to set.
+
+**Returns:** Promise<any)
+
+---
+
+### set_autobalance_threshold(max_diff)
+
+Sets the autobalance threshold.
 
 **Parameters:**
 
 - `max_diff` (*number*): The maximum difference to set.
 
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### set_broadcast_message(msg, save = true)
 
-### setBroadcast(msg, save = true)
-
- Sets a broadcast message.
+Sets a broadcast message.
 
 **Parameters:**
 
 - `msg` (*string*): The message to broadcast.
 - `save` (*boolean*, optional): Whether to save the message.
 
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### set_camera_discord_webhooks_config(config)
 
-### setCameraDiscordWebhooksConfig()
+Sets the camera Discord webhooks configuration.
 
- Sets the camera Discord webhooks configuration.
+**Parameters:**
 
-**Returns:** Promise<any>
+- `config` (*object*): The configuration object.
 
----
-
-
-### setCameraNotificationConfig()
-
- Sets the camera notification configuration.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### set_camera_notification_config(config)
 
-### setChatCommandsConfig()
+Sets the camera notification configuration.
 
- Sets the chat commands configuration.
+**Parameters:**
 
-**Returns:** Promise<any>
+- `config` (*object*): The configuration object.
 
----
-
-
-### setChatDiscordWebhooksConfig()
-
- Sets the chat Discord webhooks configuration.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### set_chat_commands_config(config)
 
-### setExpiredVipConfig()
+Sets the chat commands configuration.
 
- Sets the expired VIP configuration.
+**Parameters:**
 
-**Returns:** Promise<any>
+- `config` (*object*): The configuration object.
+
+**Returns:** Promise<any)
 
 ---
 
+### set_chat_discord_webhooks_config(config)
 
-### setIdleAutokickTime(minutes)
+Sets the chat Discord webhooks configuration.
 
- Sets the idle autokick time.
+**Parameters:**
+
+- `config` (*object*): The configuration object.
+
+**Returns:** Promise<any)
+
+---
+
+### set_expired_vip_config(config)
+
+Sets the expired VIP configuration.
+
+**Parameters:**
+
+- `config` (*object*): The configuration object.
+
+**Returns:** Promise<any)
+
+---
+
+### set_idle_autokick_time(minutes)
+
+Sets the idle autokick time.
 
 **Parameters:**
 
 - `minutes` (*number*): The number of minutes to set.
 
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### set_kills_discord_webhooks_config(config)
 
-### setKillsDiscordWebhooksConfig()
+Sets the kills Discord webhooks configuration.
 
- Sets the kills Discord webhooks configuration.
+**Parameters:**
 
-**Returns:** Promise<any>
+- `config` (*object*): The configuration object.
 
----
-
-
-### setLogLineWebhookConfig()
-
- Sets the log line webhook configuration.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### set_log_line_webhook_config(config)
 
-### setLogStreamConfig()
+Sets the log line webhook configuration.
 
- Sets the log stream configuration.
+**Parameters:**
 
-**Returns:** Promise<any>
+- `config` (*object*): The configuration object.
+
+**Returns:** Promise<any)
 
 ---
 
+### set_log_stream_config(config)
 
-### setMap(map_name)
+Sets the log stream configuration.
 
- Sets the current map.
+**Parameters:**
+
+- `config` (*object*): The configuration object.
+
+**Returns:** Promise<any)
+
+---
+
+### set_map(map_name)
+
+Sets the current map.
 
 **Parameters:**
 
 - `map_name` (*string*): The name of the map to set.
 
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### set_map_shuffle_enabled(enabled)
 
-### setMapShuffleEnabled(enabled)
-
- Sets the map shuffle enabled status.
+Sets the map shuffle enabled status.
 
 **Parameters:**
 
 - `enabled` (*boolean*): The status to set.
 
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### set_map_rotation(rotation)
 
-### setMapRotation(rotation)
-
- Sets the map rotation.
+Sets the map rotation.
 
 **Parameters:**
 
 - `rotation` (*array*): The new map rotation.
 
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### set_max_ping_autokick(max_ms)
 
-### setMaxPingAutokick(max_ms)
-
- Sets the max ping autokick value.
+Sets the max ping autokick value.
 
 **Parameters:**
 
 - `max_ms` (*number*): The maximum ping in milliseconds.
 
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### set_name(server_name)
 
-### setName()
+Sets the server name.
 
- Sets the server name.
+**Parameters:**
 
-**Returns:** Promise<any>
+- `server_name` (*string*): The new server name.
 
----
-
-
-### setNameKickConfig()
-
- Sets the name kick configuration.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### set_name_kick_config(config)
 
-### setProfanities(profanities)
+Sets the name kick configuration.
 
- Sets the list of profanities.
+**Parameters:**
+
+- `config` (*object*): The configuration object.
+
+**Returns:** Promise<any)
+
+---
+
+### set_profanities(profanities)
+
+Sets the list of profanities.
 
 **Parameters:**
 
 - `profanities` (*array*): The list of profanities to set.
 
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### set_queue_length(num)
 
-### setQueueLength(num)
-
- Sets the queue length.
+Sets the queue length.
 
 **Parameters:**
 
 - `num` (*number*): The number of players in the queue.
 
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### set_rcon_connection_settings_config(config)
 
-### setRconConnectionSettingsConfig()
+Sets the RCON connection settings configuration.
 
- Sets the RCON connection settings configuration.
+**Parameters:**
 
-**Returns:** Promise<any>
+- `config` (*object*): The configuration object.
 
----
-
-
-### setRconServerSettingsConfig()
-
- Sets the RCON server settings configuration.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### set_rcon_server_settings_config(config)
 
-### setRealVipConfig()
+Sets the RCON server settings configuration.
 
- Sets the real VIP configuration.
+**Parameters:**
 
-**Returns:** Promise<any>
+- `config` (*object*): The configuration object.
 
----
-
-
-### setScorebotConfig()
-
- Sets the scorebot configuration.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### set_real_vip_config(config)
 
-### setServerNameChangeConfig()
+Sets the real VIP configuration.
 
- Sets the server name change configuration.
+**Parameters:**
 
-**Returns:** Promise<any>
+- `config` (*object*): The configuration object.
 
----
-
-
-### setStandardBroadcastMessages()
-
- Sets the standard broadcast messages.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### set_scorebot_config(config)
 
-### setStandardPunishmentsMessages()
+Sets the scorebot configuration.
 
- Sets the standard punishments messages.
+**Parameters:**
 
-**Returns:** Promise<any>
+- `config` (*object*): The configuration object.
 
----
-
-
-### setStandardWelcomeMessages()
-
- Sets the standard welcome messages.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### set_server_name_change_config(config)
 
-### setSteamConfig()
+Sets the server name change configuration.
 
- Sets the Steam configuration.
+**Parameters:**
 
-**Returns:** Promise<any>
+- `config` (*object*): The configuration object.
+
+**Returns:** Promise<any)
 
 ---
 
+### set_standard_broadcast_messages(config)
 
-### setTeamSwitchCooldown(minutes)
+Sets the standard broadcast messages.
 
- Sets the team switch cooldown.
+**Parameters:**
+
+- `config` (*object*): The configuration object.
+
+**Returns:** Promise<any)
+
+---
+
+### set_standard_punishments_messages(config)
+
+Sets the standard punishments messages.
+
+**Parameters:**
+
+- `config` (*object*): The configuration object.
+
+**Returns:** Promise<any)
+
+---
+
+### set_standard_welcome_messages(config)
+
+Sets the standard welcome messages.
+
+**Parameters:**
+
+- `config` (*object*): The configuration object.
+
+**Returns:** Promise<any)
+
+---
+
+### set_steam_config(config)
+
+Sets the Steam configuration.
+
+**Parameters:**
+
+- `config` (*object*): The configuration object.
+
+**Returns:** Promise<any)
+
+---
+
+### set_team_switch_cooldown(minutes)
+
+Sets the team switch cooldown.
 
 **Parameters:**
 
 - `minutes` (*number*): The number of minutes to set.
 
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### set_tk_ban_on_connect_config(config)
 
-### setTkBanOnConnectConfig()
+Sets the TK ban on connect configuration.
 
- Sets the TK ban on connect configuration.
+**Parameters:**
 
-**Returns:** Promise<any>
+- `config` (*object*): The configuration object.
 
----
-
-
-### setVacGameBansConfig()
-
- Sets the VAC game bans configuration.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### set_vac_game_bans_config(config)
 
-### setVipSlotsNum(num)
+Sets the VAC game bans configuration.
 
- Sets the number of VIP slots.
+**Parameters:**
+
+- `config` (*object*): The configuration object.
+
+**Returns:** Promise<any)
+
+---
+
+### set_vip_slots_num(num)
+
+Sets the number of VIP slots.
 
 **Parameters:**
 
 - `num` (*number*): The number of VIP slots.
 
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### set_votekick_autotoggle_config(config)
 
-### setVotekickAutotoggleConfig()
-
- Sets the votekick autotoggle configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### setVotekickEnabled(bool_)
-
- Sets the votekick enabled status.
+Sets the votekick autotoggle configuration.
 
 **Parameters:**
 
-- `bool_` (*boolean*): The status to set.
+- `config` (*object*): The configuration object.
 
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### set_votekick_enabled(enabled)
 
-### setVotekickThreshold(threshold_pairs)
+Sets the votekick enabled status.
 
- Sets the votekick threshold.
+**Parameters:**
+
+- `enabled` (*boolean*): The status to set.
+
+**Returns:** Promise<any)
+
+---
+
+### set_votekick_threshold(threshold_pairs)
+
+Sets the votekick threshold.
 
 **Parameters:**
 
 - `threshold_pairs` (*array*): The threshold pairs to set.
 
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### set_votemap_config(config)
 
-### setVotemapConfig()
-
- Sets the votemap configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### setWatchlistDiscordWebhooksConfig()
-
- Sets the watchlist Discord webhooks configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### setWelcomeMessage(msg, save = true)
-
- Sets the welcome message.
+Sets the votemap configuration.
 
 **Parameters:**
 
-- `msg` (*string*): The welcome message.
-- `save` (*boolean*, optional): Whether to save the message.
+- `config` (*object*): The configuration object.
 
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
-
 
 ### unban()
 
- Unbans a player.
+Unbans a player.
 
-**Returns:** Promise<any>
-
----
-
-
-### unblacklistPlayer()
-
- Unblacklists a player.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### unblacklist_player()
 
-### unflagPlayer()
+Unblacklists a player.
 
- Unflags a player.
-
-**Returns:** Promise<any>
-
----
-
-
-### uploadVips()
-
- Uploads the VIP list.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### unflag_player()
 
-### validateAdminPingsDiscordWebhooksConfig()
+Unflags a player.
 
- Validates the admin pings Discord webhooks configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### validateAuditDiscordWebhooksConfig()
-
- Validates the audit Discord webhooks configuration.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### upload_vips()
 
-### validateAutoBroadcastsConfig()
+Uploads the VIP list.
 
- Validates the auto broadcasts configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### validateAutoModLevelConfig()
-
- Validates the auto mod level configuration.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### validate_admin_pings_discord_webhooks_config()
 
-### validateAutoModNoLeaderConfig()
+Validates the admin pings Discord webhooks configuration.
 
- Validates the auto mod no leader configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### validateAutoModSeedingConfig()
-
- Validates the auto mod seeding configuration.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### validate_audit_discord_webhooks_config()
 
-### validateAutoModSoloTankConfig()
+Validates the audit Discord webhooks configuration.
 
- Validates the auto mod solo tank configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### validateCameraDiscordWebhooksConfig()
-
- Validates the camera Discord webhooks configuration.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### validate_auto_broadcasts_config()
 
-### validateCameraNotificationConfig()
+Validates the auto broadcasts configuration.
 
- Validates the camera notification configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### validateChatCommandsConfig()
-
- Validates the chat commands configuration.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### validate_auto_mod_level_config()
 
-### validateChatDiscordWebhooksConfig()
+Validates the auto mod level configuration.
 
- Validates the chat Discord webhooks configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### validateExpiredVipConfig()
-
- Validates the expired VIP configuration.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### validate_auto_mod_no_leader_config()
 
-### validateKillsDiscordWebhooksConfig()
+Validates the auto mod no leader configuration.
 
- Validates the kills Discord webhooks configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### validateLogLineWebhookConfig()
-
- Validates the log line webhook configuration.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### validate_auto_mod_seeding_config()
 
-### validateLogStreamConfig()
+Validates the auto mod seeding configuration.
 
- Validates the log stream configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### validateNameKickConfig()
-
- Validates the name kick configuration.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### validate_auto_mod_solo_tank_config()
 
-### validateRconConnectionSettingsConfig()
+Validates the auto mod solo tank configuration.
 
- Validates the RCON connection settings configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### validateRconServerSettingsConfig()
-
- Validates the RCON server settings configuration.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### validate_camera_discord_webhooks_config()
 
-### validateRealVipConfig()
+Validates the camera Discord webhooks configuration.
 
- Validates the real VIP configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### validateScorebotConfig()
-
- Validates the scorebot configuration.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### validate_camera_notification_config()
 
-### validateServerNameChangeConfig()
+Validates the camera notification configuration.
 
- Validates the server name change configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### validateStandardBroadcastMessages()
-
- Validates the standard broadcast messages.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### validate_chat_commands_config()
 
-### validateStandardPunishmentsMessages()
+Validates the chat commands configuration.
 
- Validates the standard punishments messages.
-
-**Returns:** Promise<any>
-
----
-
-
-### validateStandardWelcomeMessages()
-
- Validates the standard welcome messages.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### validate_chat_discord_webhooks_config()
 
-### validateSteamConfig()
+Validates the chat Discord webhooks configuration.
 
- Validates the Steam configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### validateTkBanOnConnectConfig()
-
- Validates the TK ban on connect configuration.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### validate_expired_vip_config()
 
-### validateVacGameBansConfig()
+Validates the expired VIP configuration.
 
- Validates the VAC game bans configuration.
-
-**Returns:** Promise<any>
-
----
-
-
-### validateVotekickAutotoggleConfig()
-
- Validates the votekick autotoggle configuration.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### validate_kills_discord_webhooks_config()
 
-### validateVotemapConfig()
+Validates the kills Discord webhooks configuration.
 
- Validates the votemap configuration.
-
-**Returns:** Promise<any>
+**Returns:** Promise<any)
 
 ---
 
+### validate_log_line_webhook_config()
 
-### validateWatchlistDiscordWebhooksConfig()
+Validates the log line webhook configuration.
 
- Validates the watchlist Discord webhooks configuration.
+**Returns:** Promise<any)
 
-**Returns:** Promise<any>
+---
+
+### validate_log_stream_config()
+
+Validates the log stream configuration.
+
+**Returns:** Promise<any)
+
+---
+
+### validate_name_kick_config()
+
+Validates the name kick configuration.
+
+**Returns:** Promise<any)
+
+---
+
+### validate_rcon_connection_settings_config()
+
+Validates the RCON connection settings configuration.
+
+**Returns:** Promise<any)
+
+---
+
+### validate_rcon_server_settings_config()
+
+Validates the RCON server settings configuration.
+
+**Returns:** Promise<any)
+
+---
+
+### validate_real_vip_config()
+
+Validates the real VIP configuration.
+
+**Returns:** Promise<any)
+
+---
+
+### validate_scorebot_config()
+
+Validates the scorebot configuration.
+
+**Returns:** Promise<any)
+
+---
+
+### validate_server_name_change_config()
+
+Validates the server name change configuration.
+
+**Returns:** Promise<any)
+
+---
+
+### validate_standard_broadcast_messages()
+
+Validates the standard broadcast messages.
+
+**Returns:** Promise<any)
+
+---
+
+### validate_standard_punishments_messages()
+
+Validates the standard punishments messages.
+
+**Returns:** Promise<any)
+
+---
+
+### validate_standard_welcome_messages()
+
+Validates the standard welcome messages.
+
+**Returns:** Promise<any)
+
+---
+
+### validate_steam_config()
+
+Validates the Steam configuration.
+
+**Returns:** Promise<any)
+
+---
+
+### validate_tk_ban_on_connect_config()
+
+Validates the TK ban on connect configuration.
+
+**Returns:** Promise<any)
+
+---
+
+### validate_vac_game_bans_config()
+
+Validates the VAC game bans configuration.
+
+**Returns:** Promise<any)
+
+---
+
+### validate_votekick_autotoggle_config()
+
+Validates the votekick autotoggle configuration.
+
+**Returns:** Promise<any)
+
+---
+
+### validate_votemap_config()
+
+Validates the votemap configuration.
+
+**Returns:** Promise<any)
+
+---
+
+### validate_watchlist_discord_webhooks_config()
+
+Validates the watchlist Discord webhooks configuration.
+
+**Returns:** Promise<any)
