@@ -1,5 +1,3 @@
-# API Module Documentation
-
 ## Overview
 
 This module provides a wrapper around various API endpoints, facilitating interaction with the backend. Each method corresponds to an API endpoint and uses the fetch API to perform HTTP requests.
