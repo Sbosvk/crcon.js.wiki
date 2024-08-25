@@ -1,0 +1,1 @@
+[**API Documentation**](https://github.com/Sbosvk/crcon.js/wiki/API-Documentation)
