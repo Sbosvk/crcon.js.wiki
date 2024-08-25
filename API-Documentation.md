@@ -20,28 +20,28 @@ This version is fully compatible with the CRCON v10 API, ensuring all current fe
 
 ### **Admin Management**
 
-#### `async get_admin_groups()`
+#### `get_admin_groups`
 Fetches the list of admin groups.
 
 **Returns:** `Promise<any>`
 
 ---
 
-#### `async get_admin_ids()`
+#### `get_admin_ids`
 Fetches the list of admin IDs.
 
 **Returns:** `Promise<any>`
 
 ---
 
-#### `async get_admin_pings_discord_webhooks_config()`
+#### `get_admin_pings_discord_webhooks_config`
 Fetches the configuration for admin ping Discord webhooks.
 
 **Returns:** `Promise<any>`
 
 ---
 
-#### `async add_admin({ player_id, role, description } = {})`
+#### `add_admin`
 Adds a new admin.
 
 **Parameters:**
@@ -53,7 +53,7 @@ Adds a new admin.
 
 ---
 
-#### `async remove_admin({ player_id } = {})`
+#### `remove_admin`
 Removes an admin by player ID.
 
 **Parameters:**
@@ -65,31 +65,40 @@ Removes an admin by player ID.
 
 ### **Audit Logs**
 
-#### `async get_audit_logs()`
+#### `get_audit_logs`
 Fetches the audit logs.
 
 **Returns:** `Promise<any>`
 
 ---
 
-#### `async get_audit_logs_autocomplete()`
+#### `get_audit_logs_autocomplete`
 Fetches autocomplete suggestions for audit logs.
 
 **Returns:** `Promise<any>`
 
 ---
 
-#### `async get_historical_logs({ player_name, player_id, action, limit, from_, till, time_sort, exact_player_match, exact_action, server_filter } = {})`
+#### `get_historical_logs`
 Fetches historical logs based on filters.
 
 **Parameters:**
-- Various filters for customizing the log search.
+- `player_name` (string, optional): The name of the player to filter logs.
+- `player_id` (string, optional): The ID of the player to filter logs.
+- `action` (string, optional): The action type to filter logs.
+- `limit` (number, optional): The number of logs to retrieve.
+- `from_` (string, optional): Start date/time for logs retrieval.
+- `till` (string, optional): End date/time for logs retrieval.
+- `time_sort` (string, optional): Sort order of logs (`asc` or `desc`).
+- `exact_player_match` (boolean, optional): Whether to match the player name exactly.
+- `exact_action` (boolean, optional): Whether to match the action exactly.
+- `server_filter` (string, optional): Filter logs by server.
 
 **Returns:** `Promise<any>`
 
 ---
 
-#### `async get_historical_logs_csv()`
+#### `get_historical_logs_csv`
 Downloads historical logs as a CSV file.
 
 **Returns:** `Promise<any>`
@@ -98,63 +107,63 @@ Downloads historical logs as a CSV file.
 
 ### **Auto Moderation**
 
-#### `async get_auto_broadcasts_config()`
+#### `get_auto_broadcasts_config`
 Fetches the configuration for auto broadcasts.
 
 **Returns:** `Promise<any>`
 
 ---
 
-#### `async get_auto_mod_level_config()`
+#### `get_auto_mod_level_config`
 Fetches the auto moderation level configuration.
 
 **Returns:** `Promise<any>`
 
 ---
 
-#### `async get_auto_mod_no_leader_config()`
+#### `get_auto_mod_no_leader_config`
 Fetches the auto moderation no leader configuration.
 
 **Returns:** `Promise<any>`
 
 ---
 
-#### `async get_auto_mod_seeding_config()`
+#### `get_auto_mod_seeding_config`
 Fetches the auto moderation seeding configuration.
 
 **Returns:** `Promise<any>`
 
 ---
 
-#### `async get_auto_mod_solo_tank_config()`
+#### `get_auto_mod_solo_tank_config`
 Fetches the auto moderation solo tank configuration.
 
 **Returns:** `Promise<any>`
 
 ---
 
-#### `async get_auto_settings()`
+#### `get_auto_settings`
 Fetches the current auto settings.
 
 **Returns:** `Promise<any>`
 
 ---
 
-#### `async get_autobalance_enabled()`
+#### `get_autobalance_enabled`
 Fetches the current status of auto balance.
 
 **Returns:** `Promise<any>`
 
 ---
 
-#### `async get_autobalance_threshold()`
+#### `get_autobalance_threshold`
 Fetches the auto balance threshold.
 
 **Returns:** `Promise<any>`
 
 ---
 
-#### `async set_auto_mod_level_config({ by, config, reset_to_default, kwargs } = {})`
+#### `set_auto_mod_level_config`
 Sets the auto moderation level configuration.
 
 **Parameters:**
@@ -167,7 +176,7 @@ Sets the auto moderation level configuration.
 
 ---
 
-#### `async set_auto_mod_no_leader_config({ by, config, reset_to_default, kwargs } = {})`
+#### `set_auto_mod_no_leader_config`
 Sets the auto moderation no leader configuration.
 
 **Parameters:**
@@ -180,7 +189,7 @@ Sets the auto moderation no leader configuration.
 
 ---
 
-#### `async set_auto_mod_seeding_config({ by, user_config, reset_to_default, kwargs } = {})`
+#### `set_auto_mod_seeding_config`
 Sets the auto moderation seeding configuration.
 
 **Parameters:**
@@ -193,7 +202,7 @@ Sets the auto moderation seeding configuration.
 
 ---
 
-#### `async set_auto_mod_solo_tank_config({ by, config, reset_to_default, kwargs } = {})`
+#### `set_auto_mod_solo_tank_config`
 Sets the auto moderation solo tank configuration.
 
 **Parameters:**
@@ -206,7 +215,7 @@ Sets the auto moderation solo tank configuration.
 
 ---
 
-#### `async set_autobalance_enabled({ value } = {})`
+#### `set_autobalance_enabled`
 Enables or disables auto balance.
 
 **Parameters:**
@@ -216,7 +225,7 @@ Enables or disables auto balance.
 
 ---
 
-#### `async set_autobalance_threshold({ max_diff } = {})`
+#### `set_autobalance_threshold`
 Sets the auto balance threshold.
 
 **Parameters:**
@@ -228,7 +237,7 @@ Sets the auto balance threshold.
 
 ### **Bans & Blacklists**
 
-#### `async get_ban({ player_id } = {})`
+#### `get_ban`
 Fetches ban information for a specific player.
 
 **Parameters:**
@@ -238,14 +247,14 @@ Fetches ban information for a specific player.
 
 ---
 
-#### `async get_bans()`
+#### `get_bans`
 Fetches the list of all bans.
 
 **Returns:** `Promise<any>`
 
 ---
 
-#### `async get_blacklist({ blacklist_id } = {})`
+#### `get_blacklist`
 Fetches blacklist information for a specific ID.
 
 **Parameters:**
@@ -255,24 +264,29 @@ Fetches blacklist information for a specific ID.
 
 ---
 
-#### `async get_blacklist_records({ player_id, reason, blacklist_id, exclude_expired, page_size, page } = {})`
+#### `get_blacklist_records`
 Fetches blacklist records based on filters.
 
 **Parameters:**
-- Various filters for customizing the search.
+- `player_id` (string, optional): The player ID to filter records.
+- `reason` (string, optional): The reason to filter records.
+- `blacklist_id` (string, optional): The blacklist ID to filter records.
+- `exclude_expired` (boolean, optional): Whether to exclude expired records.
+- `page_size` (number, optional): The number of records per page.
+- `page` (number, optional): The page number to retrieve.
 
 **Returns:** `Promise<any>`
 
 ---
 
-#### `async get_blacklists()`
+#### `get_blacklists`
 Fetches the list of all blacklists.
 
 **Returns:** `Promise<any>`
 
 ---
 
-#### `async temp_ban({ player_name, player_id, duration_hours, reason, by } = {})`
+#### `temp_ban`
 Issues a temporary ban.
 
 **Parameters:**
@@ -286,7 +300,7 @@ Issues a temporary ban.
 
 ---
 
-#### `async perma_ban({ player_name, player_id, reason, by } = {})`
+#### `perma_ban`
 Issues a permanent ban.
 
 **Parameters:**
@@ -299,7 +313,7 @@ Issues a permanent ban.
 
 ---
 
-#### `async remove_temp_ban({ player_id } = {})`
+#### `remove_temp_ban`
 Removes a temporary ban by player ID.
 
 **Parameters:**
@@ -309,7 +323,7 @@ Removes a temporary ban by player ID.
 
 ---
 
-#### `async remove_perma_ban({ player_id } = {})`
+#### `remove_perma_ban`
 Removes a permanent ban by player ID.
 
 **Parameters:**
@@ -319,7 +333,7 @@ Removes a permanent ban by player ID.
 
 ---
 
-#### `async unban({ player_id } = {})`
+#### `unban`
 Unbans a player by player ID.
 
 **Parameters:**
@@ -329,7 +343,7 @@ Unbans a player by player ID.
 
 ---
 
-#### `async unblacklist_player({ player_id } = {})`
+#### `unblacklist_player`
 Removes a player from the blacklist.
 
 **Parameters:**
@@ -341,14 +355,14 @@ Removes a player from the blacklist.
 
 ### **Player Management**
 
-#### `async get_players()`
+#### `get_players`
 Fetches the list of all players.
 
 **Returns:** `Promise<any>`
 
 ---
 
-#### `async get_player_info({ player_name, can_fail } = {})`
+#### `get_player_info`
 Fetches information about a specific player.
 
 **Parameters:**
@@ -359,7 +373,7 @@ Fetches information about a specific player.
 
 ---
 
-#### `async get_detailed_player_info({ player_name } = {})`
+#### `get_detailed_player_info`
 Fetches detailed information about a specific player.
 
 **Parameters:**
@@ -369,14 +383,14 @@ Fetches detailed information about a specific player.
 
 ---
 
-#### `async get_detailed_players()`
+#### `get_detailed_players`
 Fetches detailed information about all players.
 
 **Returns:** `Promise<any>`
 
 ---
 
-#### `async flag_player({ player_id, flag, player_name, comment } = {})`
+#### `flag_player`
 Flags a player with a specific label.
 
 **Parameters:**
@@ -389,7 +403,7 @@ Flags a player with a specific label.
 
 ---
 
-#### `async kick({ player_name, reason, by, player_id } = {})`
+#### `kick`
 Kicks a player from the game.
 
 **Parameters:**
@@ -402,7 +416,7 @@ Kicks a player from the game.
 
 ---
 
-#### `async message_player({ player_name, player_id, message, by, save_message } = {})`
+#### `message_player`
 Sends a message to a player.
 
 **Parameters:**
@@ -416,7 +430,7 @@ Sends a message to a player.
 
 ---
 
-#### `async post_player_comment({ player_id, comment, by } = {})`
+#### `post_player_comment`
 Posts a comment for a player.
 
 **Parameters:**
@@ -428,7 +442,7 @@ Posts a comment for a player.
 
 ---
 
-#### `async punish({ player_name, reason, by } = {})`
+#### `punish`
 Punishes a player.
 
 **Parameters:**
@@ -440,7 +454,7 @@ Punishes a player.
 
 ---
 
-#### `async switch_player_now({ player_name } = {})`
+#### `switch_player_now`
 Immediately switches a player to another team.
 
 **Parameters:**
@@ -450,7 +464,7 @@ Immediately switches a player to another team.
 
 ---
 
-#### `async switch_player_on_death({ player_name, by } = {})`
+#### `switch_player_on_death`
 Switches a player to another team upon their death.
 
 **Parameters:**
@@ -461,7 +475,7 @@ Switches a player to another team upon their death.
 
 ---
 
-#### `async watch_player({ player_id, reason, by, player_name } = {})`
+#### `watch_player`
 Adds a player to the watchlist.
 
 **Parameters:**
@@ -474,7 +488,7 @@ Adds a player to the watchlist.
 
 ---
 
-#### `async unwatch_player({ player_id } = {})`
+#### `unwatch_player`
 Removes a player from the watchlist.
 
 **Parameters:**
@@ -486,42 +500,42 @@ Removes a player from the watchlist.
 
 ### **VIP Management**
 
-#### `async get_vip_ids()`
+#### `get_vip_ids`
 Fetches the list of VIP IDs.
 
 **Returns:** `Promise<any>`
 
 ---
 
-#### `async get_expired_vip_config()`
+#### `get_expired_vip_config`
 Fetches the configuration for expired VIPs.
 
 **Returns:** `Promise<any>`
 
 ---
 
-#### `async get_real_vip_config()`
+#### `get_real_vip_config`
 Fetches the real VIP configuration.
 
 **Returns:** `Promise<any>`
 
 ---
 
-#### `async get_vip_slots_num()`
+#### `get_vip_slots_num`
 Fetches the number of VIP slots.
 
 **Returns:** `Promise<any>`
 
 ---
 
-#### `async get_vips_count()`
+#### `get_vips_count`
 Fetches the total count of VIPs.
 
 **Returns:** `Promise<any>`
 
 ---
 
-#### `async add_vip({ player_id, description, expiration } = {})`
+#### `add_vip`
 Adds a new VIP.
 
 **Parameters:**
@@ -533,7 +547,7 @@ Adds a new VIP.
 
 ---
 
-#### `async remove_vip({ player_id } = {})`
+#### `remove_vip`
 Removes a VIP by player ID.
 
 **Parameters:**
@@ -543,21 +557,21 @@ Removes a VIP by player ID.
 
 ---
 
-#### `async upload_vips()`
+#### `upload_vips`
 Uploads VIP configurations to the server.
 
 **Returns:** `Promise<any>`
 
 ---
 
-#### `async upload_vips_result()`
+#### `upload_vips_result`
 Fetches the result of the VIP upload.
 
 **Returns:** `Promise<any>`
 
 ---
 
-#### `async download_vips()`
+#### `download_vips`
 Downloads VIP configurations from the server.
 
 **Returns:** `Promise<any>`
@@ -566,14 +580,14 @@ Downloads VIP configurations from the server.
 
 ### **Server Settings**
 
-#### `async get_server_settings()`
+#### `get_server_settings`
 Fetches the server settings.
 
 **Returns:** `Promise<any>`
 
 ---
 
-#### `async set_server_name({ name } = {})`
+#### `set_server_name`
 Sets the server name.
 
 **Parameters:**
@@ -583,7 +597,7 @@ Sets the server name.
 
 ---
 
-#### `async set_map({ map_name } = {})`
+#### `set_map`
 Sets the current map to the specified map name.
 
 **Parameters:**
@@ -593,7 +607,7 @@ Sets the current map to the specified map name.
 
 ---
 
-#### `async set_map_shuffle_enabled({ enabled } = {})`
+#### `set_map_shuffle_enabled`
 Enables or disables map shuffle.
 
 **Parameters:**
@@ -603,7 +617,7 @@ Enables or disables map shuffle.
 
 ---
 
-#### `async set_team_switch_cooldown({ minutes } = {})`
+#### `set_team_switch_cooldown`
 Sets the cooldown time for team switches.
 
 **Parameters:**
@@ -613,7 +627,7 @@ Sets the cooldown time for team switches.
 
 ---
 
-#### `async set_max_ping_autokick({ max_ms } = {})`
+#### `set_max_ping_autokick`
 Sets the maximum ping threshold for autokick.
 
 **Parameters:**
@@ -625,28 +639,28 @@ Sets the maximum ping threshold for autokick.
 
 ### **Miscellaneous**
 
-#### `async get_connection_info()`
+#### `get_connection_info`
 Fetches the connection information of the server.
 
 **Returns:** `Promise<any>`
 
 ---
 
-#### `async clear_cache()`
+#### `clear_cache`
 Clears the server cache.
 
 **Returns:** `Promise<any>`
 
 ---
 
-#### `async reconnect_gameserver()`
+#### `reconnect_gameserver`
 Reconnects the game server.
 
 **Returns:** `Promise<any>`
 
 ---
 
-#### `async run_raw_command()`
+#### `run_raw_command`
 Executes a raw command on the server.
 
 **Returns:** `Promise<any>`
