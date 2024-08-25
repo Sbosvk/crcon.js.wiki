@@ -390,6 +390,48 @@ Fetches detailed information about all players.
 
 ---
 
+#### `get_player_profile`
+Fetches the profile of a specific player, including session details.
+
+**Parameters:**
+- `player_id` (string, optional): The ID of the player to fetch the profile for.
+- `num_sessions` (number, optional): The number of sessions to include in the profile.
+
+**Returns:** `Promise<any>`
+
+---
+
+#### `get_playerids`
+Fetches player IDs with an optional dictionary format.
+
+**Parameters:**
+- `as_dict` (boolean, optional): Whether to return the results as a dictionary.
+
+**Returns:** `Promise<any>`
+
+---
+
+#### `get_players_history`
+Fetches the history of players based on filters.
+
+**Parameters:**
+- `page` (number, optional): The page number to retrieve.
+- `page_size` (number, optional): The number of records per page.
+- `last_seen_from` (string, optional): Start date/time for filtering by last seen.
+- `last_seen_till` (string, optional): End date/time for filtering by last seen.
+- `player_id` (string, optional): Filter by player ID.
+- `player_name` (string, optional): Filter by player name.
+- `blacklisted` (boolean, optional): Filter by blacklist status.
+- `is_watched` (boolean, optional): Filter by watchlist status.
+- `exact_name_match` (boolean, optional): Whether to match the player name exactly.
+- `ignore_accent` (boolean, optional): Whether to ignore accents in name matching.
+- `flags` (string, optional): Filter by player flags.
+- `country` (string, optional): Filter by player country.
+
+**Returns:** `Promise<any>`
+
+---
+
 #### `flag_player`
 Flags a player with a specific label.
 
@@ -662,6 +704,20 @@ Reconnects the game server.
 
 #### `run_raw_command`
 Executes a raw command on the server.
+
+**Returns:** `Promise<any>`
+
+---
+
+#### `get_version`
+Fetches the current version of the server or API.
+
+**Returns:** `Promise<any>`
+
+---
+
+#### `get_status`
+Fetches the current status of the server.
 
 **Returns:** `Promise<any>`
 
