@@ -63,6 +63,26 @@ Removes an admin by player ID.
 
 ---
 
+#### `describe_admin_pings_discord_webhooks_config`
+Fetches configuration details for admin ping Discord webhooks.
+
+**Returns:** `Promise<any>`
+
+---
+
+#### `validate_admin_pings_discord_webhooks_config`
+Validates configuration for admin ping Discord webhooks.
+
+**Parameters:**
+- `by` (string, optional): User initiating the request.
+- `config` (object, optional): Configuration object to validate.
+- `reset_to_default` (boolean, optional): If true, resets to default.
+- `kwargs` (object, optional): Additional arguments.
+
+**Returns:** `Promise<any>`
+
+---
+
 ### **Audit Logs**
 
 #### `get_audit_logs`
@@ -100,6 +120,19 @@ Fetches historical logs based on filters.
 
 #### `get_historical_logs_csv`
 Downloads historical logs as a CSV file.
+
+**Returns:** `Promise<any>`
+
+---
+
+#### `validate_audit_discord_webhooks_config`
+Validates audit webhook configuration.
+
+**Parameters:**
+- `by` (string, optional): User initiating the request.
+- `config` (object, optional): Configuration to validate.
+- `reset_to_default` (boolean, optional): Reset to default if true.
+- `kwargs` (object, optional): Additional arguments.
 
 **Returns:** `Promise<any>`
 
@@ -167,9 +200,9 @@ Fetches the auto balance threshold.
 Sets the auto moderation level configuration.
 
 **Parameters:**
-- `by` (string, optional): The user making the change.
-- `config` (object, optional): The configuration to be applied.
-- `reset_to_default` (boolean, optional): Reset the configuration to default.
+- `by` (string, optional): User initiating the request.
+- `config` (object, optional): Configuration to set.
+- `reset_to_default` (boolean, optional): Reset to default if true.
 - `kwargs` (object, optional): Additional arguments.
 
 **Returns:** `Promise<any>`
@@ -180,9 +213,9 @@ Sets the auto moderation level configuration.
 Sets the auto moderation no leader configuration.
 
 **Parameters:**
-- `by` (string, optional): The user making the change.
-- `config` (object, optional): The configuration to be applied.
-- `reset_to_default` (boolean, optional): Reset the configuration to default.
+- `by` (string, optional): User initiating the request.
+- `config` (object, optional): Configuration to set.
+- `reset_to_default` (boolean, optional): Reset to default if true.
 - `kwargs` (object, optional): Additional arguments.
 
 **Returns:** `Promise<any>`
@@ -193,9 +226,9 @@ Sets the auto moderation no leader configuration.
 Sets the auto moderation seeding configuration.
 
 **Parameters:**
-- `by` (string, optional): The user making the change.
-- `user_config` (object, optional): The user-defined configuration.
-- `reset_to_default` (boolean, optional): Reset the configuration to default.
+- `by` (string, optional): User initiating the request.
+- `user_config` (object, optional): Configuration to set.
+- `reset_to_default` (boolean, optional): Reset to default if true.
 - `kwargs` (object, optional): Additional arguments.
 
 **Returns:** `Promise<any>`
@@ -206,9 +239,9 @@ Sets the auto moderation seeding configuration.
 Sets the auto moderation solo tank configuration.
 
 **Parameters:**
-- `by` (string, optional): The user making the change.
-- `config` (object, optional): The configuration to be applied.
-- `reset_to_default` (boolean, optional): Reset the configuration to default.
+- `by` (string, optional): User initiating the request.
+- `config` (object, optional): Configuration to set.
+- `reset_to_default` (boolean, optional): Reset to default if true.
 - `kwargs` (object, optional): Additional arguments.
 
 **Returns:** `Promise<any>`
@@ -230,6 +263,46 @@ Sets the auto balance threshold.
 
 **Parameters:**
 - `max_diff` (number, optional): The maximum difference allowed.
+
+**Returns:** `Promise<any>`
+
+---
+
+#### `describe_auto_broadcasts_config`
+Fetches configuration details for auto broadcasts.
+
+**Returns:** `Promise<any>`
+
+---
+
+#### `describe_auto_mod_level_config`
+Fetches configuration details for auto moderation levels.
+
+**Returns:** `Promise<any>`
+
+---
+
+#### `validate_auto_mod_level_config`
+Validates auto moderation level configuration.
+
+**Parameters:**
+- `by` (string, optional): User initiating the request.
+- `config` (object, optional): Configuration to validate.
+- `reset_to_default` (boolean, optional): Reset to default if true.
+- `kwargs` (object, optional): Additional arguments.
+
+**Returns:** `Promise<any>`
+
+---
+
+#### `validate_auto_broadcasts_config`
+Validates auto broadcast configuration.
+
+**Parameters:**
+- `by` (string, optional): User initiating the request.
+- `config` (object, optional): Configuration to validate.
+- `reset_to_default` (boolean, optional): Reset to default if true.
+- `kwargs` (object, optional): Additional arguments.
 
 **Returns:** `Promise<any>`
 
@@ -678,6 +751,39 @@ Sets the maximum ping threshold for autokick.
 **Returns:** `Promise<any>`
 
 ---
+
+#### `set_votekick_autotoggle_config`
+Sets the vote kick auto toggle configuration.
+
+**Parameters:**
+- `by` (string, optional): User initiating the request.
+- `config` (object, optional): Configuration to apply.
+- `reset_to_default` (boolean, optional): If true, resets to default.
+- `kwargs` (object, optional): Additional arguments.
+
+**Returns:** `Promise<any>`
+
+---
+
+# API Module Documentation
+
+## Overview
+
+This module provides a wrapper around various API endpoints, facilitating interaction with the backend. Each method corresponds to an API endpoint and uses the fetch API to perform HTTP requests.
+
+This version is fully compatible with the CRCON v10 API, ensuring all current features and endpoints are supported.
+
+## Constructor
+
+### `constructor(baseURL, config = {})`
+
+#### **Parameters**
+
+- **`baseURL`** (string): The base URL of the API.
+- **`config`** (object, optional): Configuration options for the API instance.
+  - **`token`** (string, optional): A bearer token for authentication. If set, this token will be used for all API calls.
+
+## Methods
 
 ### **Miscellaneous**
 
